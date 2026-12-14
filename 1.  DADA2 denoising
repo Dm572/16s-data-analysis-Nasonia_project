@@ -1,7 +1,7 @@
 
 ##Using DADA2 to denoise and identify the ASVs among the samples 
 qiime dada2 denoise-paired \
-  --i-demultiplexed-seqs demux.qza \
+  --i-demultiplexed-seqs paired-end-demux.qza \
   --p-trunc-len-f 220 \
   --p-trunc-len-r 220 \
   --p-n-threads 16 \
