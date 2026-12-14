@@ -1,3 +1,4 @@
+
 #!/bin/bash
 #SBATCH --job-name=extract_reads
 #SBATCH --nodes=1
@@ -7,13 +8,14 @@
 #SBATCH --export=NONE
 
 module load qiime2/2024.5
+qiime2-amplicon
 cd /scratch/evo-epi/dm572/gg2
 
 qiime feature-classifier extract-reads \
-  --i-sequences 2024.09.backbone.full-length.fna.qza \
+  --i-sequences silva-138.1-seqs.qza \
   --p-f-primer ACTCCTACGGGAGGCAGCAG \
   --p-r-primer GGACTACHVGGGTWTCTAAT \
-  --o-reads gg2-v34.ref.seqs.qza \
+  --o-reads silva-v34.ref.seqs.qza \
   --p-n-jobs $SLURM_CPUS_PER_TASK
 
   ###Got the primers from BGI 
