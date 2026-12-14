@@ -2,3 +2,9 @@ qiime tools export --input-path unrooted-tree.qza --output-path exported-tree
 qiime tools export --input-path rep-seqs-dada2.qza --output-path exported-seqs
 qiime tools export --input-path taxonomy.silva.sklearn.qza --output-path exported-tax
 qiime tools export --input-path table-dada2.qza --output-path exported-table
+
+### Exporting feature-table.biom 
+biom convert -i exported-table/feature-table.biom -o otu_table_json.biom --to-json 
+
+##or to a tsv 
+biom convert -i exported-table/feature-table.biom -o table.tsv --to-tsv 
