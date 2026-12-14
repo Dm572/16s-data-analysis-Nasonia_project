@@ -8,9 +8,9 @@
 
 module load qiime2/2024.5
 qiime2-amplicon
-cd /scratch/evo-epi/dm572/gg2
+cd /scratch/evo-epi/dm572/Nasonia_microbiome
 
 qiime feature-classifier fit-classifier-naive-bayes \
-  --i-reference-reads gg2-v34.ref.seqs.qza \
-  --i-reference-taxonomy 2024.09.backbone.tax.qza \
-  --o-classifier gg2-v34.classifier.trained.qza
+  --i-reference-reads silva-v34.ref.seqs.qza \
+  --i-reference-taxonomy silva-138.1-tax.qza \
+  --o-classifier silva-v34.classifier.trained.qza
